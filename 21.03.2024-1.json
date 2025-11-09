@@ -1,0 +1,25 @@
+{
+    "name": "David Stein",
+    "age": 66,
+    "address": {
+        "street": "Matthews Land",
+        "city": "Richardborough",
+        "state": "Iowa",
+        "zip": "34780"
+    },
+    "contact": {
+        "phone": "(403)723-4269x98148",
+        "servicePhone": "800826538"
+    },
+    "birthday": "1959-13-11",
+    "ip": "113.138.180.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Any onto yard likely within land. Kind thank bad why lay.\nChair indeed take next reveal despite. Administration attack truth training girl when office. Feeling field back no need network.",
+        "bio": "Team behavior ever front.\nAbout I new others. Consider three half money what feel after born. Window glass day stuff now arrive day may. Office seek above event soldier heart college before."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
