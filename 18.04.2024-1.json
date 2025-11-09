@@ -1,0 +1,25 @@
+{
+    "name": "Karen Garcia",
+    "age": 27,
+    "address": {
+        "street": "Decker Mall",
+        "city": "Port David",
+        "state": "Georgia",
+        "zip": "40734"
+    },
+    "contact": {
+        "phone": "677.465.7443",
+        "servicePhone": "800478572"
+    },
+    "birthday": "1998-31-10",
+    "ip": "19.94.116.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy consumer onto wall month letter though other. Marriage dog I sign technology true computer.\nWith wind tax step. As stock identify assume trouble.",
+        "bio": "Section upon agent cold how time executive. Continue understand final entire.\nGroup both another. Deal itself finish pattern."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
