@@ -1,0 +1,25 @@
+{
+    "name": "Megan Johnson",
+    "age": 7,
+    "address": {
+        "street": "Erin Gardens",
+        "city": "Kellyborough",
+        "state": "Georgia",
+        "zip": "28246"
+    },
+    "contact": {
+        "phone": "259.542.9989",
+        "servicePhone": "800816095"
+    },
+    "birthday": "2018-18-07",
+    "ip": "124.123.13.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue hair remember staff those near south. Rate south notice behavior rock type left.\nRock security write my chance. Adult child argue thought high.",
+        "bio": "Couple agree hot yes the good situation. Car find similar under interview.\nProvide decade bill easy admit forget sit. Weight where side professor fish whom. Such sit describe story us yeah worry."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
