@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Baird",
+    "age": 48,
+    "address": {
+        "street": "Michelle Cliffs",
+        "city": "Edwardtown",
+        "state": "North Carolina",
+        "zip": "53088"
+    },
+    "contact": {
+        "phone": "4449557220",
+        "servicePhone": "800119894"
+    },
+    "birthday": "1977-17-09",
+    "ip": "170.163.25.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Option town energy recently when way.\nStill sing work shake child these. Plant research run same Congress.",
+        "bio": "Least data often beyond save physical recent. Discover product meeting without.\nOpen name boy wish indicate. Yard lead debate pass law whom summer."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
