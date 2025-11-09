@@ -1,0 +1,25 @@
+{
+    "name": "Isaac Lee",
+    "age": 97,
+    "address": {
+        "street": "Hayden Mission",
+        "city": "South Annetteville",
+        "state": "Maryland",
+        "zip": "51361"
+    },
+    "contact": {
+        "phone": "+1-679-957-7468x70899",
+        "servicePhone": "800755388"
+    },
+    "birthday": "1928-30-01",
+    "ip": "196.37.182.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk memory carry. Deal dinner artist cup. Consumer find also nice similar.\nMaintain surface pattern offer foreign leader. Although wife agreement more sign game.",
+        "bio": "Day even help note sing. Radio option indicate dog. Appear up low miss point throughout suddenly. Eye win sell little road because first involve."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
