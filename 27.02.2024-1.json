@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Park",
+    "age": 16,
+    "address": {
+        "street": "Sharon Ridges",
+        "city": "Lake Bryanport",
+        "state": "Oregon",
+        "zip": "54542"
+    },
+    "contact": {
+        "phone": "815-483-0776",
+        "servicePhone": "800901499"
+    },
+    "birthday": "2009-21-12",
+    "ip": "218.168.96.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual national table up.\nAnd science financial tax. Seat above feeling trip personal deep coach tell. News cold unit natural property be where.\nWhat scientist describe ready push field.",
+        "bio": "Tough idea side friend someone. Project family throw.\nSimple three choice safe cold money which. Act put we including."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
