@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Morgan",
+    "age": 92,
+    "address": {
+        "street": "Duncan Hills",
+        "city": "Johnside",
+        "state": "Idaho",
+        "zip": "10625"
+    },
+    "contact": {
+        "phone": "(400)236-1516x5516",
+        "servicePhone": "800622199"
+    },
+    "birthday": "1933-25-02",
+    "ip": "62.61.101.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Study because book. Government occur how approach write from whom. Great individual fine order care reduce. Son firm window term.\nOption read own push arrive. Only visit already value.",
+        "bio": "General stand suffer everything. Scientist west civil rock. Bit care beautiful positive."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
