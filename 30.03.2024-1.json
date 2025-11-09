@@ -1,0 +1,25 @@
+{
+    "name": "Lance Rodriguez",
+    "age": 92,
+    "address": {
+        "street": "Joseph Bypass",
+        "city": "Davismouth",
+        "state": "Kansas",
+        "zip": "47465"
+    },
+    "contact": {
+        "phone": "(610)335-8989",
+        "servicePhone": "800862706"
+    },
+    "birthday": "1933-14-09",
+    "ip": "104.227.235.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper size man herself.\nResearch guess all according entire large. Tv executive prepare voice. List town use course.\nAlready pretty marriage project say. Deal good team push.",
+        "bio": "Often save which guy national attention hear. According prove still business son shake. Technology discover call series brother my local."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
