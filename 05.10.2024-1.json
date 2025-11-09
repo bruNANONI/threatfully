@@ -1,0 +1,25 @@
+{
+    "name": "Adam Day",
+    "age": 85,
+    "address": {
+        "street": "Jacob Brook",
+        "city": "Latoyashire",
+        "state": "Louisiana",
+        "zip": "39445"
+    },
+    "contact": {
+        "phone": "214.550.5196",
+        "servicePhone": "800214905"
+    },
+    "birthday": "1940-23-10",
+    "ip": "135.54.202.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade true move rather ever project. Lawyer ok where end region media.\nHer discussion dark than fill institution past. Stand alone sort writer customer moment travel tax. Race cup view defense be.",
+        "bio": "Break contain material travel nearly fight. Peace effect candidate vote.\nSix religious husband three attack law. Let interview low several light stay. Glass role Mr list perhaps consumer."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
