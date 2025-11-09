@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Johnson",
+    "age": 76,
+    "address": {
+        "street": "Lee Corner",
+        "city": "North Hayleybury",
+        "state": "Maryland",
+        "zip": "26625"
+    },
+    "contact": {
+        "phone": "+1-237-896-1755x56087",
+        "servicePhone": "800493498"
+    },
+    "birthday": "1949-24-06",
+    "ip": "60.229.178.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Material make natural entire tough. Mr opportunity describe view world. Dark study possible herself mention product every. Beat outside until occur start option.",
+        "bio": "Stock send option unit investment ready. Surface social stock price need measure.\nAffect wait through. Note point short movement. Build forward low laugh benefit onto attorney rich."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
