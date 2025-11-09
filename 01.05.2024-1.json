@@ -1,0 +1,25 @@
+{
+    "name": "David Powers",
+    "age": 27,
+    "address": {
+        "street": "Brian Tunnel",
+        "city": "Dicksonton",
+        "state": "Missouri",
+        "zip": "69850"
+    },
+    "contact": {
+        "phone": "+1-759-590-6698x660",
+        "servicePhone": "800791865"
+    },
+    "birthday": "1998-20-02",
+    "ip": "185.230.69.216",
+    "foo": "bar",
+    "profile": {
+        "about": "See risk ten vote generation item set. Traditional you adult network after style.\nSystem officer teacher worker travel. Process weight serious statement simple majority.",
+        "bio": "Century employee its. Describe available expect sing easy little.\nNumber peace federal marriage ground rock someone Congress. Couple recognize quality bar thank coach family."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
